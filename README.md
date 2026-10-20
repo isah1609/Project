@@ -8,7 +8,7 @@ Please refer to the README files and code comments within each project folder fo
 
 Git LFS (Large File Storage)
 
-This project uses Git LFS to manage large model files (such as `.pt` and `.safetensors`) that exceed GitHub's 100MB file size limit. 
+This repository uses Git LFS to manage large model files (such as `.pt` and `.safetensors`) that exceed GitHub's 100MB file size limit. 
 
 The `.gitattributes` file tracks these large file extensions automatically to ensure proper upload and cloning.
 
@@ -18,7 +18,7 @@ The `.gitattributes` file tracks these large file extensions automatically to en
 
 Git LFS(대용량 파일 저장소)
 
-이 프로젝트는 GitHub의 100MB 파일 크기 제한을 초과하는 대용량 모델 파일(예: `.pt`, `.safetensors`)을 관리하기 위해 Git LFS를 사용합니다. 
+이 저장소는 GitHub의 100MB 파일 크기 제한을 초과하는 대용량 모델 파일(예: `.pt`, `.safetensors`)을 관리하기 위해 Git LFS를 사용합니다. 
 
 `.gitattributes` 파일은 이러한 대용량 파일 확장자를 자동으로 추적해 올바른 업로드와 클론이 이루어지도록 합니다.
 
