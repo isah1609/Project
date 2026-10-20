@@ -18,7 +18,7 @@ gui-settings.xml, intersection.net.xml, intersection.sumocfg, intersection_prior
 
 main.net.xml, main.rou.xml, signal.net.xml, siganl.sumocfg, view.xml :
 
-SUMO setting file
+SUMO setting file (SUMO : Traffic Simulator)
 
 report.pdf : Report including the detailed process and results
 
@@ -42,6 +42,6 @@ gui-settings.xml, intersection.net.xml, intersection.sumocfg, intersection_prior
 
 main.net.xml, main.rou.xml, signal.net.xml, siganl.sumocfg, view.xml :
 
-SUMO 설정 파일들
+SUMO 설정 파일들 (SUMO : 교통 시뮬레이터)
 
 report.pdf : 세부 진행 과정과 결과를 포함한 보고서
