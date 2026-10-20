@@ -1,0 +1,2 @@
+1. 시나리오 이름만 바꾸면 다른 시나리오 실행 가능
+scenario_file = 'scenario_1.json'

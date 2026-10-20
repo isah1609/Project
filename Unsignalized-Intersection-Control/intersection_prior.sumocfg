@@ -1,0 +1,15 @@
+<configuration>
+    <input>
+        <net-file value="intersection.net.xml"/>
+        <gui-settings-file value="view.xml"/>
+    </input>
+
+    <gui_only>
+        <delay value="300"/>
+    </gui_only>
+
+    <time>
+        <begin value="0"/>
+        <step-length value="0.1"/>
+    </time>
+</configuration>
