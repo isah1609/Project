@@ -24,7 +24,9 @@ full.ipynb: Final training code
 
 Execution Command:
 
-python inference.py --audio_dir {wav folder} --label_dir {json folder} --ckpt_path {checkpoint file} --output ./outputs/result.csv * Enter the actual path in { }
+python inference.py --audio_dir {wav folder} --label_dir {json folder} --ckpt_path {checkpoint file} --output ./outputs/result.csv 
+
+* Enter the actual path in { }
 
 Recommendations:
 
@@ -62,7 +64,9 @@ full.ipynb: 최종 학습 코드입니다.
 
 실행 명령어:
 
-python inference.py --audio_dir {wav folder} --label_dir {json folder} --ckpt_path {checkpoint file} --output ./outputs/ result.csv  * { }에 실제 경로 입력
+python inference.py --audio_dir {wav folder} --label_dir {json folder} --ckpt_path {checkpoint file} --output ./outputs/ result.csv  
+
+* { }에 실제 경로 입력
 
 권장 사항:
 
